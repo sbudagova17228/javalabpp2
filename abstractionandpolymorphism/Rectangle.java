@@ -9,6 +9,9 @@ public class Rectangle extends Shape implements IResizable{
         this.width = width;
         this.height=height;
     }
+    public Rectangle(double width,double height, String color, boolean filled){
+        super(color,filled);
+    }
     public void setWidth(double width){
         this.width=width;
     }
