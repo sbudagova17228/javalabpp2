@@ -13,8 +13,8 @@ public class Point implements IMoveable {
     }
 
     public Point(float x, float y){
-        setX(x);
-        setY(y);
+        this.x = x;
+        this.y = y;
     }
 
     public Point(Point p) {
@@ -50,8 +50,14 @@ public class Point implements IMoveable {
 
     @Override
     public boolean equals(Object obj) {
-        Point p = (Point)obj;
-        return this.x == p.x && this.y == p.y;
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof Point)) {
+            return false;
+        }
+        Point p = (Point) obj;
+        return Float.compare(x, p.x) == 0 && Float.compare(y, p.y) == 0;
     }
 
     @Override
