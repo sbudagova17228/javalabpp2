@@ -6,7 +6,7 @@ import java.util.Iterator;
 import java.util.LinkedList;
 import java.util.List;
 
-public class Task1 {
+public class Task12 {
     public static void main(String[] args) {
         List<Integer> intlist = new ArrayList<>();
         intlist.add(5);
